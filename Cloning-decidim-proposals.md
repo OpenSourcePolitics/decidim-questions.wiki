@@ -1,6 +1,6 @@
 Here's the procedure followed for 0.16 iteration.
 
-> _this procedure can be improved for sure. Operations are split and isolated in commits. Not sure if `git merge` algorithms prefer clean operation series (movement/rename then text remplacement) or aggregated ones (movement/rename/replace in the same commit).
+> _this procedure can be improved for sure. Operations are split and isolated in commits.  Not sure if `git merge` algorithms prefer clean operation series (movement/rename then text remplacement) or aggregated ones (movement/rename/replace in the same commit).
 
 ## Step 1 : checking out version
 
