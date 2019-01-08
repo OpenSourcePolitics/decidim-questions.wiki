@@ -40,7 +40,7 @@ git ls-tree -dr HEAD --name-only | grep proposal
 
 --> see commit [ef330ab](https://github.com/OpenSourcePolitics/decidim-questions/commit/ef330ab32fc79ad0b2c2ea0b2b9ea45c63048635) 
 
-### Step 4 : Bulk replace text content
+## Step 4 : Bulk replace text content
 with built Search / Replace All from text editor (⚠️Case Sensitive)
 - "Proposal" --> "Question"
 - "proposal" --> "question"
@@ -49,14 +49,14 @@ with built Search / Replace All from text editor (⚠️Case Sensitive)
 
 --> see commit [c47e068](https://github.com/OpenSourcePolitics/decidim-questions/commit/c47e06804a08fdea0574cf92eea3b89ce13e9a7a) 
 
-### Step 5 : Moving files up the module directory
+## Step 5 : Moving files up the module directory
 ```shell
 git mv decidim-questions/* ./
 ```
 
 --> see commit [5e74e9b](https://github.com/OpenSourcePolitics/decidim-questions/commit/5e74e9b9dd7baf96c5d1906f326880ca55392c70) 
 
-### Step 6 : Add missing module files from template
+## Step 6 : Add missing module files from template
 ```shell
 bundle exec decidim --component questions --external --destination_folder ../decidim-questions/
 ```
@@ -64,4 +64,4 @@ bundle exec decidim --component questions --external --destination_folder ../dec
 --> see commit [ff90b17](https://github.com/OpenSourcePolitics/decidim-questions/commit/ff90b178be1c4628480013c07fc87bfc0e5cebc6)  
 --> see commit [fcb68c4](https://github.com/OpenSourcePolitics/decidim-questions/commit/fcb68c4d1645e3d41597afd47253186746b977a9)  
 
-### Step 7 : Publish
+## Step 7 : Publish
