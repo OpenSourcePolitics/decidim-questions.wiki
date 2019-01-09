@@ -64,4 +64,35 @@ bundle exec decidim --component questions --external --destination_folder ../dec
 --> see commit [ff90b17](https://github.com/OpenSourcePolitics/decidim-questions/commit/ff90b178be1c4628480013c07fc87bfc0e5cebc6)  
 --> see commit [fcb68c4](https://github.com/OpenSourcePolitics/decidim-questions/commit/fcb68c4d1645e3d41597afd47253186746b977a9)  
 
-## Step 7 : Publish
+## Step 7 : Squash migrations
+> This step could have been done right after Step 1 to be part of the file renaming processes. Principles remains the same.
+
+### 7.1 : Generate a dummy test app 
+```shell 
+bundle exec rails test_app
+```
+
+> ⚠️ At this point, the app generation should crash around the seed part. But we only need to extract the DB schema for now.
+
+### 7.2 : Get the full schema for Proposals tables
+- Locate the Proposals related tables in the generated `./spec/decidim_dummy_app/db/schema.rb` They should be in a single pack of code.  
+- Copy the code 
+
+### 7.3 : Create the squashed migration
+```shell 
+rm ./db/migrate/*
+bundle exec rails generate migration CreateDecidimQuestions
+```
+
+--> Paste the copied code from 7.2
+
+--> see ()
+
+## Step 8 : Bundle & Tests
+Recreate the test app and it to fix the last qwirks.
+```shell
+bundle exec rails test_app
+bundle exec rails spec
+```
+
+## Step 9 : Publish
