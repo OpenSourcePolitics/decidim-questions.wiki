@@ -44,6 +44,7 @@ git ls-tree -dr HEAD --name-only | grep proposal
 with built Search / Replace All from text editor (⚠️Case Sensitive)
 - "Proposal" --> "Question"
 - "proposal" --> "question"
+- "PROPOSAL" --> "QUESTION"
 
 > _if anyone has the sed / awk command for that one :wink: _
 
